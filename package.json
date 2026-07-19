@@ -1,0 +1,33 @@
+{
+  "name": "typescript-playwright-api",
+  "version": "1.0.0",
+  "description": "API automation framework for BookStore API using Playwright and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:account": "playwright test tests/account/",
+    "test:generate-token": "playwright test tests/account/generate-token.spec.ts",
+    "test:report": "playwright show-report",
+    "type-check": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/riekkorahardian/typescript-playwright-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/riekkorahardian/typescript-playwright-api/issues"
+  },
+  "homepage": "https://github.com/riekkorahardian/typescript-playwright-api#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "dotenv": "^17.4.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}
